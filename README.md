@@ -2,7 +2,9 @@
 
 A beginner-friendly end-to-end machine learning project: predict which telecom customers are likely to leave, and serve the model through a small Streamlit web app.
 
-**Live app:** _(link will be added after deployment)_
+**Live app:** https://churn-risk-predictor-dev.streamlit.app/
+
+_Trained locally on Python 3.10.11 and deployed on Python 3.11 with the same scikit-learn version (1.7.2). I checked two example customers: the deployed app gave the same scores as my laptop (2.7% and 86.6%). The free app may sleep when unused, so the first load can take a moment._
 
 ## Screenshots
 
